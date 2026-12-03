@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>RC Rover</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<main>
+<h1><svg class="cloud-icon" viewBox="0 0 32 24" aria-hidden="true"><path d="M8 19h16a5 5 0 0 0 .4-10A8.5 8.5 0 0 0 8 8a5.5 5.5 0 0 0 0 11Z"/></svg> RC Rover <svg class="cloud-icon" viewBox="0 0 32 24" aria-hidden="true"><path d="M8 19h16a5 5 0 0 0 .4-10A8.5 8.5 0 0 0 8 8a5.5 5.5 0 0 0 0 11Z"/></svg></h1>
+<p class="subtitle">Your little rover remote</p>
+<div id="statusMsg" role="status">Not logged in</div>
+
+<div id="login">
+  <input id="email" type="email" placeholder="Email"><br>
+  <input id="pass" type="password" placeholder="Password"><br>
+  <button class="login-button" onclick="doLogin()">Log in</button>
+</div>
+
+<div class="pad" id="pad" style="display:none">
+  <div></div><button data-cmd="F">▲</button><div></div>
+  <button data-cmd="L">◀</button><button data-cmd="S">■</button><button data-cmd="R">▶</button>
+  <div></div><button data-cmd="B">▼</button><div></div>
+</div>
+</main>
+
+<script type="module" src="index.js"></script>
+</body>
+</html>
